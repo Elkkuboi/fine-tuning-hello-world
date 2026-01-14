@@ -1,0 +1,18 @@
+# Python väliaikaistiedostot
+__pycache__/
+*.py[cod]
+venv/
+.env
+
+# TÄRKEÄÄ: Estetään mallien painokertoimien päätyminen GitHubiin
+outputs/
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.jsonl
+
+# IDE-asetukset
+.vscode/
+.idea/
