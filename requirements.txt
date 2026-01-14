@@ -1,0 +1,6 @@
+datasets
+scipy
+torchvision
+rich
+tyro
+docstring_parser
